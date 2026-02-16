@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --kodnest-bg: #F7F6F3;
+  --kodnest-red: #8B0000;
+  --kodnest-muted: #6B7280;
+}
+
+body {
+  background-color: var(--kodnest-bg);
+}
